@@ -250,5 +250,7 @@ Staff: shoot notes and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
